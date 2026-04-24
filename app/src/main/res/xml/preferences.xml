@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- ===== Apariencia ===== -->
+    <PreferenceCategory android:title="Apariencia">
+
+        <ListPreference
+            android:key="pref_theme"
+            android:title="Tema de la Aplicación"
+            android:dialogTitle="Seleccionar Tema"
+            android:entries="@array/theme_names"
+            android:entryValues="@array/theme_values"
+            android:defaultValue="system"
+            android:summary="Elige entre modo claro, oscuro o temas de color" />
+
+    </PreferenceCategory>
+
+    <!-- ===== Cuenta de Usuario ===== -->
+    <PreferenceCategory android:title="Cuenta de Usuario">
+
+        <!-- Mostrar correo del usuario -->
+        <Preference
+            android:key="pref_user_email"
+            android:title="Correo Electrónico"
+            android:summary="Cargando..." />
+
+        <!-- Cambiar contraseña -->
+        <Preference
+            android:key="pref_change_password"
+            android:title="Cambiar Contraseña"
+            android:summary="Se enviará un correo de restablecimiento" />
+
+        <!-- Cerrar sesión -->
+        <Preference
+            android:key="pref_logout"
+            android:title="Cerrar Sesión"
+            android:summary="Salir de la cuenta actual" />
+    </PreferenceCategory>
+
+</PreferenceScreen>

@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema base -->
+    <style name="Theme.NoteBites" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorSecondary">@color/purple_200</item>
+    </style>
+
+    <!-- Temas adicionales -->
+    <style name="Theme_Red" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@android:color/holo_red_dark</item>
+        <item name="colorSecondary">@android:color/holo_red_light</item>
+    </style>
+
+    <style name="Theme_Green" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@android:color/holo_green_dark</item>
+        <item name="colorSecondary">@android:color/holo_green_light</item>
+    </style>
+
+    <style name="Theme_Neon" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#00FFAA</item>
+        <item name="colorSecondary">#33FFDD</item>
+    </style>
+
+</resources>

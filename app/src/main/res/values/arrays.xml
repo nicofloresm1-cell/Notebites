@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="theme_options_names">
+        <item>Claro</item>
+        <item>Oscuro</item>
+        <item>Seguir Sistema</item>
+    </string-array>
+
+    <string-array name="theme_options_values">
+        <item>light</item>
+        <item>dark</item>
+        <item>system</item>
+    </string-array>
+
+
+    <string-array name="theme_names">
+        <item>Claro</item>
+        <item>Oscuro</item>
+        <item>Sistema</item>
+        <item>Rojo</item>
+        <item>Verde</item>
+        <item>Neón</item>
+    </string-array>
+
+    <string-array name="theme_values">
+        <item>light</item>
+        <item>dark</item>
+        <item>system</item>
+        <item>red</item>
+        <item>green</item>
+        <item>neon</item>
+    </string-array>
+</resources>

@@ -1,0 +1,43 @@
+# Android / Gradle
+.gradle/
+build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# Sistema
+.DS_Store
+
+# NDK
+.externalNativeBuild/
+.cxx/
+
+# Otros
+captures/
+
+# Sensibles
+*.keystore
+*.jks
+keystore.properties
+google-services.json
+
+# Builds
+*.apk
+*.aab
+
+# Logs
+*.log
+*.tmp
+*.swp
+
+# Testing
+reports/
+test-results/
+
+# Librerías
+*.aar
+
+local.properties
+keystore.properties

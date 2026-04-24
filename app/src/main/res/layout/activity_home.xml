@@ -1,0 +1,47 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp">
+
+
+    <TextView
+        android:id="@+id/tvQuoteOfTheDay"
+        android:layout_width="wrap_content"
+        android:layout_height="96dp"
+        android:layout_marginTop="24dp"
+        android:padding="8dp"
+        android:text="Cargando dato externo..."
+        android:textAlignment="center"
+        android:textStyle="italic" />
+
+    <Button
+        android:id="@+id/btnRecetas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mis Recetas"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnNotas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mis Notas"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnPreferencias"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ajustes y Preferencias" />
+
+    <Button
+        android:id="@+id/btnSensoresIot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sensores IoT"
+        android:padding="16dp"
+        android:layout_marginTop="12dp"/>
+
+</LinearLayout>

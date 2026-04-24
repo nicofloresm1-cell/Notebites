@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">NoteBites</string>
+    <string name="quote_format">%1$s"\n- %2$s</string>
+    <string name="error_connection">Error de conexión al cargar la cita.</string>
+    <string name="welcome_message">Bienvenido/a a NoteBites.</string>
+</resources>
+
+
+
